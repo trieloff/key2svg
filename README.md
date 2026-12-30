@@ -1,5 +1,7 @@
 # key2svg
 
+![An old brass key whose right half turns into a clean vector outline](https://raw.githubusercontent.com/trieloff/key2svg/master/docs/hero.webp)
+
 Command line tools to convert Keynote slides to SVG. You can think of it as a "print-to-SVG" script, so it does not create animated SVGs, just plain static SVGs.
 
 ## Prerequisites
